@@ -1,0 +1,731 @@
+region,date,length_meters
+Bedford,2016-12-30,69672.36
+Bedford,2017-12-30,69379.71
+Bedford,2018-12-30,70199.93
+Bedford,2019-12-30,71964.34
+Bedford,2020-12-30,72719.8
+Bedford,2021-12-30,75114.91
+Bedford,2022-12-30,81111.62
+Bedford,2023-12-30,86708.98
+Bedford,2024-12-30,91288.06
+Bedford,2025-12-30,111861.38
+Blackburn with Darwen,2016-12-30,10473.53
+Blackburn with Darwen,2017-12-30,10429.76
+Blackburn with Darwen,2018-12-30,13213.16
+Blackburn with Darwen,2019-12-30,22972.07
+Blackburn with Darwen,2020-12-30,33939.15
+Blackburn with Darwen,2021-12-30,36259.44
+Blackburn with Darwen,2022-12-30,37359.72
+Blackburn with Darwen,2023-12-30,37351.18
+Blackburn with Darwen,2024-12-30,43661.3
+Blackburn with Darwen,2025-12-30,47216.24
+Blackpool,2016-12-30,5071.61
+Blackpool,2017-12-30,5071.61
+Blackpool,2018-12-30,6990.83
+Blackpool,2019-12-30,7195.69
+Blackpool,2020-12-30,7247.9
+Blackpool,2021-12-30,7807.5
+Blackpool,2022-12-30,8315.29
+Blackpool,2023-12-30,8869.93
+Blackpool,2024-12-30,8885.7
+Blackpool,2025-12-30,17084.51
+"Bournemouth, Christchurch and Poole",2016-12-30,95143.1
+"Bournemouth, Christchurch and Poole",2017-12-30,95468.26
+"Bournemouth, Christchurch and Poole",2018-12-30,95432.43
+"Bournemouth, Christchurch and Poole",2019-12-30,95774.3
+"Bournemouth, Christchurch and Poole",2020-12-30,116123.91
+"Bournemouth, Christchurch and Poole",2021-12-30,117957.46
+"Bournemouth, Christchurch and Poole",2022-12-30,122495.13
+"Bournemouth, Christchurch and Poole",2023-12-30,124571.58
+"Bournemouth, Christchurch and Poole",2024-12-30,128476.4
+"Bournemouth, Christchurch and Poole",2025-12-30,136047.77
+Bracknell Forest,2016-12-30,108037.86
+Bracknell Forest,2017-12-30,121208.95
+Bracknell Forest,2018-12-30,119724.05
+Bracknell Forest,2019-12-30,113785.41
+Bracknell Forest,2020-12-30,111744.49
+Bracknell Forest,2021-12-30,117539.96
+Bracknell Forest,2022-12-30,117860.68
+Bracknell Forest,2023-12-30,117968.34
+Bracknell Forest,2024-12-30,117339.67
+Bracknell Forest,2025-12-30,118381.0
+Brighton and Hove,2016-12-30,28187.59
+Brighton and Hove,2017-12-30,28900.36
+Brighton and Hove,2018-12-30,32685.99
+Brighton and Hove,2019-12-30,33415.09
+Brighton and Hove,2020-12-30,26161.68
+Brighton and Hove,2021-12-30,43333.96
+Brighton and Hove,2022-12-30,44442.49
+Brighton and Hove,2023-12-30,44869.37
+Brighton and Hove,2024-12-30,40128.24
+Brighton and Hove,2025-12-30,41776.06
+Buckinghamshire,2016-12-30,47324.39
+Buckinghamshire,2017-12-30,56708.21
+Buckinghamshire,2018-12-30,62854.13
+Buckinghamshire,2019-12-30,64778.41
+Buckinghamshire,2020-12-30,69243.08
+Buckinghamshire,2021-12-30,84598.77
+Buckinghamshire,2022-12-30,88576.53
+Buckinghamshire,2023-12-30,95021.57
+Buckinghamshire,2024-12-30,104849.73
+Buckinghamshire,2025-12-30,121573.74
+Cambridgeshire and Peterborough Combined Authority,2016-12-30,535098.54
+Cambridgeshire and Peterborough Combined Authority,2017-12-30,548646.19
+Cambridgeshire and Peterborough Combined Authority,2018-12-30,567811.48
+Cambridgeshire and Peterborough Combined Authority,2019-12-30,584249.63
+Cambridgeshire and Peterborough Combined Authority,2020-12-30,612708.8
+Cambridgeshire and Peterborough Combined Authority,2021-12-30,625393.3
+Cambridgeshire and Peterborough Combined Authority,2022-12-30,635406.22
+Cambridgeshire and Peterborough Combined Authority,2023-12-30,709113.07
+Cambridgeshire and Peterborough Combined Authority,2024-12-30,737884.01
+Cambridgeshire and Peterborough Combined Authority,2025-12-30,752368.31
+Central Bedfordshire,2016-12-30,59470.69
+Central Bedfordshire,2017-12-30,62217.0
+Central Bedfordshire,2018-12-30,62922.59
+Central Bedfordshire,2019-12-30,65431.42
+Central Bedfordshire,2020-12-30,70474.12
+Central Bedfordshire,2021-12-30,82832.57
+Central Bedfordshire,2022-12-30,91881.84
+Central Bedfordshire,2023-12-30,121312.34
+Central Bedfordshire,2024-12-30,142229.32
+Central Bedfordshire,2025-12-30,151383.48
+Cheshire East,2016-12-30,66068.53
+Cheshire East,2017-12-30,84639.44
+Cheshire East,2018-12-30,89835.94
+Cheshire East,2019-12-30,92425.64
+Cheshire East,2020-12-30,91547.79
+Cheshire East,2021-12-30,104161.5
+Cheshire East,2022-12-30,111447.2
+Cheshire East,2023-12-30,119981.51
+Cheshire East,2024-12-30,126320.47
+Cheshire East,2025-12-30,129315.49
+Cheshire West and Chester,2016-12-30,87573.02
+Cheshire West and Chester,2017-12-30,119207.73
+Cheshire West and Chester,2018-12-30,121230.2
+Cheshire West and Chester,2019-12-30,131664.94
+Cheshire West and Chester,2020-12-30,139585.07
+Cheshire West and Chester,2021-12-30,145231.02
+Cheshire West and Chester,2022-12-30,148814.31
+Cheshire West and Chester,2023-12-30,156596.2
+Cheshire West and Chester,2024-12-30,162475.31
+Cheshire West and Chester,2025-12-30,165125.93
+Cornwall,2016-12-30,115445.58
+Cornwall,2017-12-30,115816.95
+Cornwall,2018-12-30,116625.06
+Cornwall,2019-12-30,117344.77
+Cornwall,2020-12-30,115469.18
+Cornwall,2021-12-30,124970.3
+Cornwall,2022-12-30,135620.07
+Cornwall,2023-12-30,134731.56
+Cornwall,2024-12-30,143814.58
+Cornwall,2025-12-30,148191.85
+Cumbria,2016-12-30,155422.47
+Cumbria,2017-12-30,162195.36
+Cumbria,2018-12-30,166588.36
+Cumbria,2019-12-30,168818.77
+Cumbria,2020-12-30,181157.32
+Cumbria,2021-12-30,180714.34
+Cumbria,2022-12-30,196620.72
+Cumbria,2023-12-30,193855.28
+Cumbria,2024-12-30,222854.91
+Cumbria,2025-12-30,219628.86
+Devon,2016-12-30,331996.35
+Devon,2017-12-30,344650.64
+Devon,2018-12-30,356187.75
+Devon,2019-12-30,362540.14
+Devon,2020-12-30,373040.96
+Devon,2021-12-30,378145.59
+Devon,2022-12-30,356269.47
+Devon,2023-12-30,355472.25
+Devon,2024-12-30,362124.23
+Devon,2025-12-30,365780.39
+Dorset,2016-12-30,82453.48
+Dorset,2017-12-30,90752.26
+Dorset,2018-12-30,96488.83
+Dorset,2019-12-30,100956.38
+Dorset,2020-12-30,105702.59
+Dorset,2021-12-30,108282.16
+Dorset,2022-12-30,107667.68
+Dorset,2023-12-30,115569.16
+Dorset,2024-12-30,117344.39
+Dorset,2025-12-30,119959.02
+East Midlands Combined Authority,2016-12-30,1033625.87
+East Midlands Combined Authority,2017-12-30,1067797.58
+East Midlands Combined Authority,2018-12-30,1106335.43
+East Midlands Combined Authority,2019-12-30,1152377.99
+East Midlands Combined Authority,2020-12-30,1038766.36
+East Midlands Combined Authority,2021-12-30,1047666.27
+East Midlands Combined Authority,2022-12-30,1094417.71
+East Midlands Combined Authority,2023-12-30,1153037.74
+East Midlands Combined Authority,2024-12-30,1244602.47
+East Midlands Combined Authority,2025-12-30,1320244.37
+East Riding of Yorkshire,2016-12-30,108539.81
+East Riding of Yorkshire,2017-12-30,117350.81
+East Riding of Yorkshire,2018-12-30,118161.25
+East Riding of Yorkshire,2019-12-30,123744.54
+East Riding of Yorkshire,2020-12-30,122542.34
+East Riding of Yorkshire,2021-12-30,124063.59
+East Riding of Yorkshire,2022-12-30,134735.62
+East Riding of Yorkshire,2023-12-30,147283.26
+East Riding of Yorkshire,2024-12-30,146798.87
+East Riding of Yorkshire,2025-12-30,153264.21
+East Sussex,2016-12-30,99637.84
+East Sussex,2017-12-30,101617.99
+East Sussex,2018-12-30,105069.34
+East Sussex,2019-12-30,105795.79
+East Sussex,2020-12-30,93741.44
+East Sussex,2021-12-30,110272.41
+East Sussex,2022-12-30,114076.47
+East Sussex,2023-12-30,136324.75
+East Sussex,2024-12-30,143344.12
+East Sussex,2025-12-30,144605.05
+Essex,2016-12-30,374403.22
+Essex,2017-12-30,368696.16
+Essex,2018-12-30,366176.87
+Essex,2019-12-30,358540.18
+Essex,2020-12-30,383692.44
+Essex,2021-12-30,399751.45
+Essex,2022-12-30,417362.81
+Essex,2023-12-30,437548.65
+Essex,2024-12-30,464882.91
+Essex,2025-12-30,472695.51
+Gloucestershire,2016-12-30,139356.6
+Gloucestershire,2017-12-30,154089.75
+Gloucestershire,2018-12-30,161742.99
+Gloucestershire,2019-12-30,166885.67
+Gloucestershire,2020-12-30,184270.14
+Gloucestershire,2021-12-30,191821.24
+Gloucestershire,2022-12-30,211504.25
+Gloucestershire,2023-12-30,230994.76
+Gloucestershire,2024-12-30,238305.06
+Gloucestershire,2025-12-30,242614.95
+Greater London,2016-12-30,624552.82
+Greater London,2017-12-30,745359.91
+Greater London,2018-12-30,1020034.37
+Greater London,2019-12-30,1099092.3
+Greater London,2020-12-30,1173038.87
+Greater London,2021-12-30,1216853.27
+Greater London,2022-12-30,1258225.73
+Greater London,2023-12-30,1290316.97
+Greater London,2024-12-30,1328249.81
+Greater London,2025-12-30,1377249.18
+Greater Manchester Combined Authority,2016-12-30,286685.44
+Greater Manchester Combined Authority,2017-12-30,402541.83
+Greater Manchester Combined Authority,2018-12-30,474270.28
+Greater Manchester Combined Authority,2019-12-30,565216.1
+Greater Manchester Combined Authority,2020-12-30,590453.61
+Greater Manchester Combined Authority,2021-12-30,593262.98
+Greater Manchester Combined Authority,2022-12-30,651237.44
+Greater Manchester Combined Authority,2023-12-30,672041.75
+Greater Manchester Combined Authority,2024-12-30,709616.1
+Greater Manchester Combined Authority,2025-12-30,750566.32
+Hampshire,2016-12-30,428585.79
+Hampshire,2017-12-30,434668.41
+Hampshire,2018-12-30,438371.33
+Hampshire,2019-12-30,438213.65
+Hampshire,2020-12-30,446788.35
+Hampshire,2021-12-30,466042.66
+Hampshire,2022-12-30,473930.21
+Hampshire,2023-12-30,495352.78
+Hampshire,2024-12-30,516748.19
+Hampshire,2025-12-30,538375.24
+Herefordshire,2016-12-30,23184.03
+Herefordshire,2017-12-30,27542.31
+Herefordshire,2018-12-30,27576.89
+Herefordshire,2019-12-30,29726.31
+Herefordshire,2020-12-30,32744.42
+Herefordshire,2021-12-30,33747.82
+Herefordshire,2022-12-30,35268.88
+Herefordshire,2023-12-30,37255.89
+Herefordshire,2024-12-30,41445.75
+Herefordshire,2025-12-30,44375.33
+Hertfordshire,2016-12-30,285274.72
+Hertfordshire,2017-12-30,274309.46
+Hertfordshire,2018-12-30,273909.81
+Hertfordshire,2019-12-30,284712.77
+Hertfordshire,2020-12-30,287521.49
+Hertfordshire,2021-12-30,295703.37
+Hertfordshire,2022-12-30,305104.06
+Hertfordshire,2023-12-30,329826.93
+Hertfordshire,2024-12-30,354895.55
+Hertfordshire,2025-12-30,378438.93
+Isle of Wight,2016-12-30,28846.41
+Isle of Wight,2017-12-30,27701.96
+Isle of Wight,2018-12-30,27704.92
+Isle of Wight,2019-12-30,32086.85
+Isle of Wight,2020-12-30,32070.31
+Isle of Wight,2021-12-30,31814.73
+Isle of Wight,2022-12-30,35035.95
+Isle of Wight,2023-12-30,36167.57
+Isle of Wight,2024-12-30,36250.4
+Isle of Wight,2025-12-30,36249.72
+Isles of Scilly,2016-12-30,0.0
+Isles of Scilly,2017-12-30,0.0
+Isles of Scilly,2018-12-30,0.0
+Isles of Scilly,2019-12-30,0.0
+Isles of Scilly,2020-12-30,0.0
+Isles of Scilly,2021-12-30,0.0
+Isles of Scilly,2022-12-30,0.0
+Isles of Scilly,2023-12-30,0.0
+Isles of Scilly,2024-12-30,0.0
+Isles of Scilly,2025-12-30,0.0
+Kent,2016-12-30,452328.45
+Kent,2017-12-30,457471.64
+Kent,2018-12-30,463057.24
+Kent,2019-12-30,465991.22
+Kent,2020-12-30,483837.11
+Kent,2021-12-30,484184.93
+Kent,2022-12-30,488971.8
+Kent,2023-12-30,527636.77
+Kent,2024-12-30,534076.28
+Kent,2025-12-30,557398.43
+Kingston upon Hull,2016-12-30,76535.47
+Kingston upon Hull,2017-12-30,76684.12
+Kingston upon Hull,2018-12-30,78896.69
+Kingston upon Hull,2019-12-30,77526.76
+Kingston upon Hull,2020-12-30,77689.53
+Kingston upon Hull,2021-12-30,80385.87
+Kingston upon Hull,2022-12-30,82804.45
+Kingston upon Hull,2023-12-30,84217.67
+Kingston upon Hull,2024-12-30,85117.68
+Kingston upon Hull,2025-12-30,85356.4
+Lancashire,2016-12-30,294101.43
+Lancashire,2017-12-30,349689.74
+Lancashire,2018-12-30,388462.01
+Lancashire,2019-12-30,415367.54
+Lancashire,2020-12-30,445262.08
+Lancashire,2021-12-30,438948.56
+Lancashire,2022-12-30,451208.33
+Lancashire,2023-12-30,467865.4
+Lancashire,2024-12-30,497613.68
+Lancashire,2025-12-30,524514.62
+Liverpool City Region Combined Authority,2016-12-30,171057.94
+Liverpool City Region Combined Authority,2017-12-30,266942.85
+Liverpool City Region Combined Authority,2018-12-30,312599.59
+Liverpool City Region Combined Authority,2019-12-30,321219.34
+Liverpool City Region Combined Authority,2020-12-30,335345.11
+Liverpool City Region Combined Authority,2021-12-30,374476.94
+Liverpool City Region Combined Authority,2022-12-30,394980.03
+Liverpool City Region Combined Authority,2023-12-30,413960.88
+Liverpool City Region Combined Authority,2024-12-30,428288.7
+Liverpool City Region Combined Authority,2025-12-30,443489.6
+Luton,2016-12-30,18362.92
+Luton,2017-12-30,18401.68
+Luton,2018-12-30,18246.87
+Luton,2019-12-30,16587.73
+Luton,2020-12-30,16505.6
+Luton,2021-12-30,19611.99
+Luton,2022-12-30,21219.28
+Luton,2023-12-30,28375.62
+Luton,2024-12-30,30582.79
+Luton,2025-12-30,34340.57
+Medway,2016-12-30,54913.48
+Medway,2017-12-30,55140.86
+Medway,2018-12-30,55583.4
+Medway,2019-12-30,55157.24
+Medway,2020-12-30,57093.58
+Medway,2021-12-30,57148.12
+Medway,2022-12-30,58952.21
+Medway,2023-12-30,59650.57
+Medway,2024-12-30,62734.94
+Medway,2025-12-30,67828.89
+Milton Keynes,2016-12-30,410375.63
+Milton Keynes,2017-12-30,414937.71
+Milton Keynes,2018-12-30,412773.1
+Milton Keynes,2019-12-30,417497.53
+Milton Keynes,2020-12-30,441023.86
+Milton Keynes,2021-12-30,449827.47
+Milton Keynes,2022-12-30,455589.32
+Milton Keynes,2023-12-30,462654.42
+Milton Keynes,2024-12-30,470160.85
+Milton Keynes,2025-12-30,482206.83
+Norfolk,2016-12-30,156631.83
+Norfolk,2017-12-30,153531.23
+Norfolk,2018-12-30,161044.8
+Norfolk,2019-12-30,181361.95
+Norfolk,2020-12-30,206034.39
+Norfolk,2021-12-30,217879.17
+Norfolk,2022-12-30,224539.57
+Norfolk,2023-12-30,237799.72
+Norfolk,2024-12-30,227152.34
+Norfolk,2025-12-30,234117.42
+North East Joint Transport Committee,2016-12-30,695158.41
+North East Joint Transport Committee,2017-12-30,709392.37
+North East Joint Transport Committee,2018-12-30,751429.63
+North East Joint Transport Committee,2019-12-30,677862.24
+North East Joint Transport Committee,2020-12-30,631029.87
+North East Joint Transport Committee,2021-12-30,756226.55
+North East Joint Transport Committee,2022-12-30,807096.29
+North East Joint Transport Committee,2023-12-30,875998.89
+North East Joint Transport Committee,2024-12-30,967856.07
+North East Joint Transport Committee,2025-12-30,1004073.56
+North East Lincolnshire,2016-12-30,5650.83
+North East Lincolnshire,2017-12-30,5650.83
+North East Lincolnshire,2018-12-30,33330.9
+North East Lincolnshire,2019-12-30,38273.03
+North East Lincolnshire,2020-12-30,38742.82
+North East Lincolnshire,2021-12-30,38827.61
+North East Lincolnshire,2022-12-30,41527.34
+North East Lincolnshire,2023-12-30,45519.08
+North East Lincolnshire,2024-12-30,48735.73
+North East Lincolnshire,2025-12-30,48900.84
+North Lincolnshire,2016-12-30,17105.46
+North Lincolnshire,2017-12-30,18717.87
+North Lincolnshire,2018-12-30,16751.15
+North Lincolnshire,2019-12-30,16906.12
+North Lincolnshire,2020-12-30,26597.18
+North Lincolnshire,2021-12-30,26808.15
+North Lincolnshire,2022-12-30,40944.53
+North Lincolnshire,2023-12-30,39801.21
+North Lincolnshire,2024-12-30,52232.59
+North Lincolnshire,2025-12-30,63420.51
+North Northamptonshire,2016-12-30,39660.29
+North Northamptonshire,2017-12-30,40199.22
+North Northamptonshire,2018-12-30,39897.1
+North Northamptonshire,2019-12-30,39196.7
+North Northamptonshire,2020-12-30,46612.57
+North Northamptonshire,2021-12-30,51052.39
+North Northamptonshire,2022-12-30,51068.74
+North Northamptonshire,2023-12-30,63026.84
+North Northamptonshire,2024-12-30,89889.39
+North Northamptonshire,2025-12-30,122061.58
+North Somerset,2016-12-30,71072.17
+North Somerset,2017-12-30,75822.27
+North Somerset,2018-12-30,73261.31
+North Somerset,2019-12-30,73500.31
+North Somerset,2020-12-30,76326.4
+North Somerset,2021-12-30,80466.07
+North Somerset,2022-12-30,83769.32
+North Somerset,2023-12-30,97963.43
+North Somerset,2024-12-30,102369.23
+North Somerset,2025-12-30,120335.52
+North Yorkshire,2016-12-30,142701.38
+North Yorkshire,2017-12-30,145456.95
+North Yorkshire,2018-12-30,145265.2
+North Yorkshire,2019-12-30,151242.18
+North Yorkshire,2020-12-30,172795.85
+North Yorkshire,2021-12-30,179341.06
+North Yorkshire,2022-12-30,186799.57
+North Yorkshire,2023-12-30,195133.39
+North Yorkshire,2024-12-30,207529.71
+North Yorkshire,2025-12-30,207634.51
+Oxfordshire,2016-12-30,274082.9
+Oxfordshire,2017-12-30,280180.5
+Oxfordshire,2018-12-30,284379.96
+Oxfordshire,2019-12-30,286232.56
+Oxfordshire,2020-12-30,292646.17
+Oxfordshire,2021-12-30,308721.35
+Oxfordshire,2022-12-30,339727.28
+Oxfordshire,2023-12-30,353744.01
+Oxfordshire,2024-12-30,369595.17
+Oxfordshire,2025-12-30,371814.44
+Plymouth,2016-12-30,54676.11
+Plymouth,2017-12-30,55707.24
+Plymouth,2018-12-30,64290.98
+Plymouth,2019-12-30,64163.44
+Plymouth,2020-12-30,65801.1
+Plymouth,2021-12-30,72061.0
+Plymouth,2022-12-30,73892.46
+Plymouth,2023-12-30,77835.95
+Plymouth,2024-12-30,78561.0
+Plymouth,2025-12-30,79612.8
+Portsmouth,2016-12-30,41418.51
+Portsmouth,2017-12-30,42924.78
+Portsmouth,2018-12-30,43206.28
+Portsmouth,2019-12-30,42670.43
+Portsmouth,2020-12-30,42759.4
+Portsmouth,2021-12-30,43242.9
+Portsmouth,2022-12-30,42649.01
+Portsmouth,2023-12-30,44125.44
+Portsmouth,2024-12-30,44335.93
+Portsmouth,2025-12-30,47050.3
+Reading,2016-12-30,37854.02
+Reading,2017-12-30,42233.3
+Reading,2018-12-30,47071.59
+Reading,2019-12-30,45354.93
+Reading,2020-12-30,45509.21
+Reading,2021-12-30,45578.2
+Reading,2022-12-30,45691.25
+Reading,2023-12-30,45896.71
+Reading,2024-12-30,47828.24
+Reading,2025-12-30,47349.56
+Shropshire,2016-12-30,58235.36
+Shropshire,2017-12-30,57490.56
+Shropshire,2018-12-30,55434.63
+Shropshire,2019-12-30,58348.1
+Shropshire,2020-12-30,62564.19
+Shropshire,2021-12-30,77035.49
+Shropshire,2022-12-30,88253.19
+Shropshire,2023-12-30,96278.55
+Shropshire,2024-12-30,97223.18
+Shropshire,2025-12-30,98324.68
+Slough,2016-12-30,23622.18
+Slough,2017-12-30,23667.29
+Slough,2018-12-30,26382.53
+Slough,2019-12-30,25984.77
+Slough,2020-12-30,31552.0
+Slough,2021-12-30,32272.14
+Slough,2022-12-30,32288.24
+Slough,2023-12-30,34706.94
+Slough,2024-12-30,39523.2
+Slough,2025-12-30,40077.98
+Somerset,2016-12-30,84501.4
+Somerset,2017-12-30,88899.24
+Somerset,2018-12-30,92951.86
+Somerset,2019-12-30,97766.84
+Somerset,2020-12-30,93124.81
+Somerset,2021-12-30,115052.63
+Somerset,2022-12-30,122183.76
+Somerset,2023-12-30,141198.98
+Somerset,2024-12-30,153568.65
+Somerset,2025-12-30,163294.92
+South Yorkshire Combined Authority,2016-12-30,158244.21
+South Yorkshire Combined Authority,2017-12-30,166985.28
+South Yorkshire Combined Authority,2018-12-30,170314.77
+South Yorkshire Combined Authority,2019-12-30,175876.01
+South Yorkshire Combined Authority,2020-12-30,195728.35
+South Yorkshire Combined Authority,2021-12-30,237536.04
+South Yorkshire Combined Authority,2022-12-30,259399.22
+South Yorkshire Combined Authority,2023-12-30,254622.18
+South Yorkshire Combined Authority,2024-12-30,261223.19
+South Yorkshire Combined Authority,2025-12-30,258553.36
+Southampton,2016-12-30,35038.39
+Southampton,2017-12-30,34041.09
+Southampton,2018-12-30,35475.05
+Southampton,2019-12-30,38742.89
+Southampton,2020-12-30,47372.07
+Southampton,2021-12-30,56827.64
+Southampton,2022-12-30,61636.92
+Southampton,2023-12-30,63316.77
+Southampton,2024-12-30,65212.68
+Southampton,2025-12-30,65870.54
+Southend-on-Sea,2016-12-30,21438.03
+Southend-on-Sea,2017-12-30,21859.17
+Southend-on-Sea,2018-12-30,21456.83
+Southend-on-Sea,2019-12-30,21124.52
+Southend-on-Sea,2020-12-30,21750.81
+Southend-on-Sea,2021-12-30,21980.32
+Southend-on-Sea,2022-12-30,20546.5
+Southend-on-Sea,2023-12-30,20371.57
+Southend-on-Sea,2024-12-30,20775.03
+Southend-on-Sea,2025-12-30,21187.23
+Staffordshire,2016-12-30,212110.97
+Staffordshire,2017-12-30,216057.47
+Staffordshire,2018-12-30,219248.98
+Staffordshire,2019-12-30,224009.85
+Staffordshire,2020-12-30,253778.55
+Staffordshire,2021-12-30,278865.84
+Staffordshire,2022-12-30,283470.06
+Staffordshire,2023-12-30,286825.23
+Staffordshire,2024-12-30,280408.92
+Staffordshire,2025-12-30,280136.84
+Stoke-on-Trent,2016-12-30,66159.67
+Stoke-on-Trent,2017-12-30,66632.84
+Stoke-on-Trent,2018-12-30,67818.77
+Stoke-on-Trent,2019-12-30,67843.57
+Stoke-on-Trent,2020-12-30,67681.11
+Stoke-on-Trent,2021-12-30,68939.43
+Stoke-on-Trent,2022-12-30,70319.28
+Stoke-on-Trent,2023-12-30,72097.21
+Stoke-on-Trent,2024-12-30,72189.9
+Stoke-on-Trent,2025-12-30,73140.5
+Suffolk,2016-12-30,213449.01
+Suffolk,2017-12-30,216592.7
+Suffolk,2018-12-30,222818.18
+Suffolk,2019-12-30,227395.99
+Suffolk,2020-12-30,242106.46
+Suffolk,2021-12-30,250831.0
+Suffolk,2022-12-30,255426.22
+Suffolk,2023-12-30,268450.11
+Suffolk,2024-12-30,268568.31
+Suffolk,2025-12-30,270391.46
+Surrey,2016-12-30,201786.53
+Surrey,2017-12-30,226485.62
+Surrey,2018-12-30,210790.2
+Surrey,2019-12-30,193482.74
+Surrey,2020-12-30,205837.26
+Surrey,2021-12-30,217154.97
+Surrey,2022-12-30,229678.82
+Surrey,2023-12-30,231710.87
+Surrey,2024-12-30,236335.5
+Surrey,2025-12-30,242582.46
+Swindon,2016-12-30,127743.83
+Swindon,2017-12-30,128791.85
+Swindon,2018-12-30,125948.26
+Swindon,2019-12-30,126904.14
+Swindon,2020-12-30,129563.46
+Swindon,2021-12-30,131139.08
+Swindon,2022-12-30,131894.16
+Swindon,2023-12-30,182129.67
+Swindon,2024-12-30,192575.05
+Swindon,2025-12-30,196488.12
+Tees Valley Combined Authority,2016-12-30,234355.88
+Tees Valley Combined Authority,2017-12-30,234180.71
+Tees Valley Combined Authority,2018-12-30,236341.9
+Tees Valley Combined Authority,2019-12-30,236488.16
+Tees Valley Combined Authority,2020-12-30,235219.84
+Tees Valley Combined Authority,2021-12-30,244090.84
+Tees Valley Combined Authority,2022-12-30,239100.97
+Tees Valley Combined Authority,2023-12-30,239242.09
+Tees Valley Combined Authority,2024-12-30,253744.77
+Tees Valley Combined Authority,2025-12-30,256086.31
+Telford and Wrekin,2016-12-30,79552.0
+Telford and Wrekin,2017-12-30,80525.81
+Telford and Wrekin,2018-12-30,81661.21
+Telford and Wrekin,2019-12-30,82117.85
+Telford and Wrekin,2020-12-30,110286.2
+Telford and Wrekin,2021-12-30,112916.39
+Telford and Wrekin,2022-12-30,119932.87
+Telford and Wrekin,2023-12-30,127703.3
+Telford and Wrekin,2024-12-30,128212.75
+Telford and Wrekin,2025-12-30,127949.95
+Thurrock,2016-12-30,34439.41
+Thurrock,2017-12-30,34515.18
+Thurrock,2018-12-30,36653.5
+Thurrock,2019-12-30,43355.01
+Thurrock,2020-12-30,67938.31
+Thurrock,2021-12-30,74620.29
+Thurrock,2022-12-30,79813.08
+Thurrock,2023-12-30,83494.15
+Thurrock,2024-12-30,88811.01
+Thurrock,2025-12-30,90913.06
+Torbay,2016-12-30,6145.49
+Torbay,2017-12-30,13362.71
+Torbay,2018-12-30,9584.94
+Torbay,2019-12-30,9252.28
+Torbay,2020-12-30,9255.38
+Torbay,2021-12-30,9198.71
+Torbay,2022-12-30,10836.37
+Torbay,2023-12-30,11370.83
+Torbay,2024-12-30,11769.23
+Torbay,2025-12-30,13556.09
+Warrington,2016-12-30,115061.4
+Warrington,2017-12-30,115621.71
+Warrington,2018-12-30,118998.17
+Warrington,2019-12-30,121360.93
+Warrington,2020-12-30,122777.5
+Warrington,2021-12-30,143811.41
+Warrington,2022-12-30,145709.74
+Warrington,2023-12-30,147250.34
+Warrington,2024-12-30,147996.09
+Warrington,2025-12-30,148505.99
+Warwickshire,2016-12-30,107885.37
+Warwickshire,2017-12-30,109589.66
+Warwickshire,2018-12-30,111729.63
+Warwickshire,2019-12-30,120085.21
+Warwickshire,2020-12-30,154302.09
+Warwickshire,2021-12-30,158155.81
+Warwickshire,2022-12-30,165349.06
+Warwickshire,2023-12-30,177092.2
+Warwickshire,2024-12-30,211132.77
+Warwickshire,2025-12-30,222455.51
+West Berkshire,2016-12-30,31685.26
+West Berkshire,2017-12-30,34731.75
+West Berkshire,2018-12-30,32507.63
+West Berkshire,2019-12-30,32329.81
+West Berkshire,2020-12-30,46240.41
+West Berkshire,2021-12-30,47177.44
+West Berkshire,2022-12-30,47202.93
+West Berkshire,2023-12-30,51705.11
+West Berkshire,2024-12-30,52434.96
+West Berkshire,2025-12-30,53013.64
+West Midlands ITA,2016-12-30,335670.63
+West Midlands ITA,2017-12-30,345117.17
+West Midlands ITA,2018-12-30,326639.54
+West Midlands ITA,2019-12-30,334174.31
+West Midlands ITA,2020-12-30,402783.31
+West Midlands ITA,2021-12-30,465762.23
+West Midlands ITA,2022-12-30,480618.5
+West Midlands ITA,2023-12-30,495464.0
+West Midlands ITA,2024-12-30,656395.83
+West Midlands ITA,2025-12-30,721752.98
+West Northamptonshire,2016-12-30,128436.62
+West Northamptonshire,2017-12-30,134018.84
+West Northamptonshire,2018-12-30,133439.09
+West Northamptonshire,2019-12-30,136212.32
+West Northamptonshire,2020-12-30,154062.58
+West Northamptonshire,2021-12-30,152784.53
+West Northamptonshire,2022-12-30,163020.66
+West Northamptonshire,2023-12-30,168786.29
+West Northamptonshire,2024-12-30,170364.51
+West Northamptonshire,2025-12-30,181224.22
+West Sussex,2016-12-30,159161.69
+West Sussex,2017-12-30,187614.15
+West Sussex,2018-12-30,197045.96
+West Sussex,2019-12-30,196327.88
+West Sussex,2020-12-30,176333.04
+West Sussex,2021-12-30,208009.45
+West Sussex,2022-12-30,222917.94
+West Sussex,2023-12-30,247746.07
+West Sussex,2024-12-30,262392.89
+West Sussex,2025-12-30,281275.28
+West Yorkshire Combined Authority,2016-12-30,341046.29
+West Yorkshire Combined Authority,2017-12-30,348361.49
+West Yorkshire Combined Authority,2018-12-30,355122.55
+West Yorkshire Combined Authority,2019-12-30,400013.89
+West Yorkshire Combined Authority,2020-12-30,448343.65
+West Yorkshire Combined Authority,2021-12-30,497782.42
+West Yorkshire Combined Authority,2022-12-30,523722.32
+West Yorkshire Combined Authority,2023-12-30,544392.9
+West Yorkshire Combined Authority,2024-12-30,537807.45
+West Yorkshire Combined Authority,2025-12-30,552878.95
+West of England Combined Authority,2016-12-30,241698.92
+West of England Combined Authority,2017-12-30,249753.01
+West of England Combined Authority,2018-12-30,255019.38
+West of England Combined Authority,2019-12-30,261554.77
+West of England Combined Authority,2020-12-30,268368.37
+West of England Combined Authority,2021-12-30,286498.09
+West of England Combined Authority,2022-12-30,303411.06
+West of England Combined Authority,2023-12-30,312374.7
+West of England Combined Authority,2024-12-30,321962.06
+West of England Combined Authority,2025-12-30,304677.3
+Wiltshire,2016-12-30,169699.5
+Wiltshire,2017-12-30,172917.34
+Wiltshire,2018-12-30,174187.25
+Wiltshire,2019-12-30,173522.33
+Wiltshire,2020-12-30,174974.48
+Wiltshire,2021-12-30,183223.49
+Wiltshire,2022-12-30,190369.95
+Wiltshire,2023-12-30,201160.55
+Wiltshire,2024-12-30,207148.87
+Wiltshire,2025-12-30,210339.51
+Windsor and Maidenhead,2016-12-30,36244.97
+Windsor and Maidenhead,2017-12-30,36272.11
+Windsor and Maidenhead,2018-12-30,36413.57
+Windsor and Maidenhead,2019-12-30,36434.01
+Windsor and Maidenhead,2020-12-30,36457.49
+Windsor and Maidenhead,2021-12-30,36854.63
+Windsor and Maidenhead,2022-12-30,37322.17
+Windsor and Maidenhead,2023-12-30,37332.1
+Windsor and Maidenhead,2024-12-30,40054.21
+Windsor and Maidenhead,2025-12-30,40348.77
+Wokingham,2016-12-30,52508.8
+Wokingham,2017-12-30,59450.31
+Wokingham,2018-12-30,72265.95
+Wokingham,2019-12-30,79459.73
+Wokingham,2020-12-30,85736.47
+Wokingham,2021-12-30,89841.77
+Wokingham,2022-12-30,100615.83
+Wokingham,2023-12-30,100842.86
+Wokingham,2024-12-30,102118.27
+Wokingham,2025-12-30,105459.74
+Worcestershire,2016-12-30,88222.88
+Worcestershire,2017-12-30,89695.81
+Worcestershire,2018-12-30,89332.7
+Worcestershire,2019-12-30,89712.44
+Worcestershire,2020-12-30,93364.44
+Worcestershire,2021-12-30,107796.3
+Worcestershire,2022-12-30,112785.81
+Worcestershire,2023-12-30,114152.56
+Worcestershire,2024-12-30,124789.35
+Worcestershire,2025-12-30,138268.72
+York,2016-12-30,112245.01
+York,2017-12-30,112483.41
+York,2018-12-30,115639.95
+York,2019-12-30,115287.17
+York,2020-12-30,123227.28
+York,2021-12-30,130871.05
+York,2022-12-30,134139.85
+York,2023-12-30,134693.02
+York,2024-12-30,134667.03
+York,2025-12-30,136593.74
